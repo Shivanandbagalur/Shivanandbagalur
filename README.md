@@ -38,7 +38,7 @@
 
 ---
 
-### 📚 [Librario: Library Management System](#) *(In Progress)*  
+### 📚 [Librario: Library Management System](https://github.com/Shivanandbagalur/Librario-LibraryManagement)   
 *Spring Boot | React.js | MySQL | JWT Auth | REST APIs*  
 - User login & role-based access  
 - Book inventory, issue/return, and fine calculation  
